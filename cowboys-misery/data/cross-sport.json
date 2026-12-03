@@ -1,0 +1,29 @@
+{
+  "_meta": {"accessed": "2026-12-03", "sources": ["S10"], "note": "Title droughts = completed seasons since last league championship, as listed by championshipdrought.com (124 NFL/NBA/MLB/NHL teams). Ties share a rank."},
+  "cowboysRank": 56, "totalTeams": 124,
+  "droughts": [
+    {"t": "Arizona Cardinals", "lg": "NFL", "last": "1947 NFL Championship", "yrs": 78},
+    {"t": "Cleveland Guardians", "lg": "MLB", "last": "1948 World Series", "yrs": 78},
+    {"t": "Sacramento Kings", "lg": "NBA", "last": "1951 NBA Finals", "yrs": 75},
+    {"t": "Toronto Maple Leafs", "lg": "NHL", "last": "1967 Stanley Cup", "yrs": 59},
+    {"t": "New York Jets", "lg": "NFL", "last": "Super Bowl III", "yrs": 57},
+    {"t": "Philadelphia Flyers", "lg": "NHL", "last": "1975 Stanley Cup", "yrs": 51},
+    {"t": "Pittsburgh Pirates", "lg": "MLB", "last": "1979 World Series", "yrs": 47},
+    {"t": "Chicago Bears", "lg": "NFL", "last": "Super Bowl XX", "yrs": 40},
+    {"t": "New York Mets", "lg": "MLB", "last": "1986 World Series", "yrs": 40},
+    {"t": "New York Rangers", "lg": "NHL", "last": "1994 Stanley Cup", "yrs": 32},
+    {"t": "Houston Rockets", "lg": "NBA", "last": "1995 NBA Finals", "yrs": 31},
+    {"t": "Dallas Cowboys", "lg": "NFL", "last": "Super Bowl XXX", "yrs": 30, "me": true},
+    {"t": "Chicago Bulls", "lg": "NBA", "last": "1998 NBA Finals", "yrs": 28},
+    {"t": "Dallas Stars", "lg": "NHL", "last": "1999 Stanley Cup", "yrs": 27, "dfw": true},
+    {"t": "Dallas Mavericks", "lg": "NBA", "last": "2011 NBA Finals", "yrs": 15, "dfw": true},
+    {"t": "Texas Rangers", "lg": "MLB", "last": "2023 World Series", "yrs": 3, "dfw": true}
+  ],
+  "dfwFinalsSince1996": [
+    {"t": "Dallas Stars", "lg": "NHL", "finals": [1999, 2000, 2020], "titles": [1999]},
+    {"t": "Dallas Mavericks", "lg": "NBA", "finals": [2006, 2011, 2024], "titles": [2011]},
+    {"t": "Texas Rangers", "lg": "MLB", "finals": [2010, 2011, 2023], "titles": [2023]},
+    {"t": "Dallas Cowboys", "lg": "NFL", "finals": [], "titles": [], "note": "No NFC Championship Game since the 1995 season, let alone a Super Bowl"}
+  ],
+  "dfwNote": "Stars: Western Conference champions 1999, 2000, 2020 (Stanley Cup 1999). Mavericks: Western Conference champions 2006, 2011, 2024 (NBA title 2011). Rangers: AL champions 2010, 2011, 2023 (first World Series title 2023). Source: Wikipedia 'Sports in Dallas'; 2023 Texas Rangers season."
+}

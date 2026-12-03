@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cowboys Misery Index — quantifying 26 seasons of Dallas fan suffering</title>
+<meta name="description" content="A data-driven, fully sourced look at how miserable it has been to be a Dallas Cowboys fan since 2000: 4 playoff wins, 0 NFC Championship Games, a record Thanksgiving collapse, and a 32-team Misery Index.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Cowboys Misery Index">
+<meta property="og:description" content="30 seasons without an NFC Championship Game. 4 playoff wins since 2000. A 21-point Thanksgiving collapse. Every number sourced.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Cowboys Misery Index">
+<meta name="twitter:description" content="30 seasons without an NFC Championship Game. 4 playoff wins since 2000. Every number sourced.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="topnav">
+  <a href="#top" class="brand"><span class="star" aria-hidden="true"></span>Misery Index</a>
+  <div class="links">
+    <a href="#timeline">Timeline</a><a href="#hall">Heartbreak Hall</a><a href="#hope">False Hope</a><a href="#league">vs NFL</a><a href="#sports">vs Sports</a><a href="#method">Method</a><a href="#sources">Sources</a>
+  </div>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-inner">
+    <p class="kicker">A data autopsy of Dallas Cowboys fandom, 2000 – 2026</p>
+    <h1><span class="big" id="hero-num">30</span><span class="unit">seasons</span></h1>
+    <p class="lede">since the Cowboys last played in an NFC Championship Game. That is the longest wait in the NFC, and the third-longest in the league. <em>Five Super Bowls, zero conference finals in three decades.</em></p>
+    <div class="stat-row" id="hero-stats"></div>
+    <p class="hero-foot">Every number below links to a source. Data checked on 3 Dec 2026, so the 2026 season is still in progress (12 of 17 games).</p>
+  </div>
+</header>
+
+<main>
+<section id="timeline" class="band">
+  <h2>The Season Timeline: expectation vs. reality</h2>
+  <p class="sub">Bars show each season's win%. The silver line is what fans had reason to expect, using last year's win% as the stand-in (I couldn't find a reliable set of preseason odds, so I didn't make one up). Bar colour shows how the season ended. Hover or tap a season for details.</p>
+  <div class="legend" id="tl-legend"></div>
+  <div class="chart" id="tl-chart"></div>
+  <h3>Season Misery Score</h3>
+  <p class="sub">The score has three parts. Losing pain is how often they lost. Expectation miss is how far they fell below last year. Hope crush is the big one: how good the team looked before the playoffs ended it.</p>
+  <div class="chart" id="sms-chart"></div>
+  <div class="callouts" id="tl-callouts"></div>
+</section>
+
+<section id="hall" class="band alt">
+  <h2>The Heartbreak Hall</h2>
+  <p class="sub">Each game gets a Heartbreak Score: <code>stakes × (lead blown + late dagger + home + rival + 2 × seed gap)</code>. The full formula is in the <a href="#method">methodology</a>. Each card links to its box score.</p>
+  <div class="hall" id="hall-list"></div>
+</section>
+
+<section id="hope" class="band">
+  <h2>The False Hope Ledger</h2>
+  <p class="sub">Since 2000, Dallas has won 12 or more games six times. Here's how each of those seasons ended.</p>
+  <div class="ledger" id="ledger"></div>
+  <div class="facts-grid" id="pain-facts"></div>
+</section>
+
+<section id="league" class="band alt">
+  <h2>NFL Fan Misery Index: all 32 fanbases since 2000</h2>
+  <p class="sub">The index combines five sourced inputs, each scaled 0–1 across the league. Don't like my weights? Drag the sliders and the ranking updates as you go.</p>
+  <div class="league-wrap">
+    <div class="sliders" id="sliders"></div>
+    <div class="chart" id="league-chart"></div>
+  </div>
+  <h3>The Hope Gap</h3>
+  <p class="sub">Each dot is a team: regular-season win% on one axis, playoff win% on the other. Teams below the dashed line do worse in January than in the fall. The further below, the more the regular season raised hopes the playoffs didn't deliver.</p>
+  <div class="chart" id="scatter"></div>
+</section>
+
+<section id="sports" class="band">
+  <h2>Beyond football: how this compares</h2>
+  <p class="sub">To be fair to everyone else: as title droughts go, 30 seasons isn't the worst. The Cowboys rank <b id="cs-rank"></b> of <b id="cs-total"></b> NFL, NBA, MLB and NHL teams. What stings is how they lose, and who's winning nearby.</p>
+  <div class="two-col">
+    <div class="chart" id="drought-chart"></div>
+    <div>
+      <h3>Meanwhile, in the same metro area</h3>
+      <p class="sub">League finals reached by Dallas–Fort Worth teams since the Cowboys' last conference title game (1995 season)</p>
+      <div class="chart" id="dfw-chart"></div>
+      <p class="note" id="dfw-note"></p>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="band alt">
+  <h2>Methodology</h2>
+  <div class="method" id="method-body"></div>
+</section>
+
+<section id="sources" class="band">
+  <h2>Sources</h2>
+  <p class="sub">All pages were read on 2026-12-03. Raw extraction notes are in <code>data/sources/SOURCES-NOTES.md</code> in the repo.</p>
+  <ol class="sources" id="source-list"></ol>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Built for the <a href="https://poidh.xyz/base/bounty/1571">poidh bounty #1571 "Quantify the misery of being a Dallas Cowboys fan"</a>. Open source under the MIT license, with no trackers and no network calls.</p>
+  <p class="small">Made with empathy for everyone who has ever said "this is the year." Not affiliated with the Dallas Cowboys or the NFL.</p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

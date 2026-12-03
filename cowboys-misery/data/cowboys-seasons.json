@@ -1,0 +1,33 @@
+{
+  "_meta": {"source": ["S1", "S2"], "accessed": "2026-12-03", "note": "2026 is in progress (12 of 17 games played as of 2026-12-03). result codes: none = missed playoffs, wc = lost wild card, div = lost divisional (after winning WC unless bye noted)."},
+  "prior1999": {"w": 8, "l": 8, "t": 0},
+  "seasons": [
+    {"y": 2000, "w": 5,  "l": 11, "t": 0, "div": "4th", "pf": 294, "pa": 361, "coach": "Dave Campo", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2001, "w": 5,  "l": 11, "t": 0, "div": "5th", "pf": 246, "pa": 338, "coach": "Dave Campo", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2002, "w": 5,  "l": 11, "t": 0, "div": "4th", "pf": 217, "pa": 329, "coach": "Dave Campo", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2003, "w": 10, "l": 6,  "t": 0, "div": "2nd", "pf": 289, "pa": 260, "coach": "Bill Parcells", "po": "wc", "poW": 0, "poL": 1, "poNote": "L 10–29 at CAR"},
+    {"y": 2004, "w": 6,  "l": 10, "t": 0, "div": "3rd", "pf": 293, "pa": 405, "coach": "Bill Parcells", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2005, "w": 9,  "l": 7,  "t": 0, "div": "3rd", "pf": 325, "pa": 308, "coach": "Bill Parcells", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2006, "w": 9,  "l": 7,  "t": 0, "div": "2nd", "pf": 425, "pa": 350, "coach": "Bill Parcells", "po": "wc", "poW": 0, "poL": 1, "poNote": "L 20–21 at SEA"},
+    {"y": 2007, "w": 13, "l": 3,  "t": 0, "div": "1st", "pf": 455, "pa": 325, "coach": "Wade Phillips", "po": "div", "poW": 0, "poL": 1, "poNote": "Bye, then L 17–21 vs NYG (as NFC #1 seed)"},
+    {"y": 2008, "w": 9,  "l": 7,  "t": 0, "div": "3rd", "pf": 362, "pa": 365, "coach": "Wade Phillips", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2009, "w": 11, "l": 5,  "t": 0, "div": "1st", "pf": 361, "pa": 250, "coach": "Wade Phillips", "po": "div", "poW": 1, "poL": 1, "poNote": "W 34–14 vs PHI, L 3–34 at MIN"},
+    {"y": 2010, "w": 6,  "l": 10, "t": 0, "div": "3rd", "pf": 394, "pa": 436, "coach": "Wade Phillips / Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2011, "w": 8,  "l": 8,  "t": 0, "div": "3rd", "pf": 369, "pa": 347, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2012, "w": 8,  "l": 8,  "t": 0, "div": "3rd", "pf": 376, "pa": 400, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2013, "w": 8,  "l": 8,  "t": 0, "div": "2nd", "pf": 439, "pa": 432, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2014, "w": 12, "l": 4,  "t": 0, "div": "1st", "pf": 467, "pa": 352, "coach": "Jason Garrett", "po": "div", "poW": 1, "poL": 1, "poNote": "W 24–20 vs DET, L 21–26 at GB"},
+    {"y": 2015, "w": 4,  "l": 12, "t": 0, "div": "4th", "pf": 275, "pa": 374, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2016, "w": 13, "l": 3,  "t": 0, "div": "1st", "pf": 421, "pa": 306, "coach": "Jason Garrett", "po": "div", "poW": 0, "poL": 1, "poNote": "Bye, then L 31–34 vs GB (as NFC #1 seed)"},
+    {"y": 2017, "w": 9,  "l": 7,  "t": 0, "div": "2nd", "pf": 354, "pa": 332, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2018, "w": 10, "l": 6,  "t": 0, "div": "1st", "pf": 339, "pa": 324, "coach": "Jason Garrett", "po": "div", "poW": 1, "poL": 1, "poNote": "W 24–22 vs SEA, L 22–30 at LAR"},
+    {"y": 2019, "w": 8,  "l": 8,  "t": 0, "div": "2nd", "pf": 434, "pa": 321, "coach": "Jason Garrett", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2020, "w": 6,  "l": 10, "t": 0, "div": "3rd", "pf": 395, "pa": 473, "coach": "Mike McCarthy", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2021, "w": 12, "l": 5,  "t": 0, "div": "1st", "pf": 530, "pa": 358, "coach": "Mike McCarthy", "po": "wc", "poW": 0, "poL": 1, "poNote": "L 17–23 vs SF"},
+    {"y": 2022, "w": 12, "l": 5,  "t": 0, "div": "2nd", "pf": 467, "pa": 342, "coach": "Mike McCarthy", "po": "div", "poW": 1, "poL": 1, "poNote": "W 31–14 at TB, L 12–19 at SF"},
+    {"y": 2023, "w": 12, "l": 5,  "t": 0, "div": "1st", "pf": 509, "pa": 315, "coach": "Mike McCarthy", "po": "wc", "poW": 0, "poL": 1, "poNote": "L 32–48 vs GB (as NFC #2 seed, vs #7)"},
+    {"y": 2024, "w": 7,  "l": 10, "t": 0, "div": "3rd", "pf": 350, "pa": 468, "coach": "Mike McCarthy", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2025, "w": 7,  "l": 9,  "t": 1, "div": "2nd", "pf": 471, "pa": 511, "coach": "Brian Schottenheimer", "po": "none", "poW": 0, "poL": 0},
+    {"y": 2026, "w": 5,  "l": 7,  "t": 0, "div": "3rd (in progress)", "pf": 375, "pa": 351, "coach": "Brian Schottenheimer", "po": "tbd", "poW": 0, "poL": 0, "partial": true}
+  ]
+}

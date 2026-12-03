@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voices in the Wilderness — 2,000 Years of Commentary on the Second Sunday of Advent (Year B)</title>
+<meta name="description" content="A verse-by-verse explorer, timeline and thematic threads of Church Fathers, medieval doctors and modern popes on Isaiah 40, Psalm 85, 2 Peter 3 and Mark 1 — every entry sourced, quotations distinguished from summaries.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Voices in the Wilderness — 2,000 years of commentary on Advent II (Year B)">
+<meta property="og:description" content="Justin Martyr to Pope Leo XIV on Isaiah 40, Psalm 85, 2 Peter 3 and Mark 1. Verse explorer, timeline, thematic threads, side-by-side compare. Every entry sourced.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og-image.png">
+<meta name="theme-color" content="#4b2a6b">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wreath" aria-hidden="true">
+    <svg viewBox="0 0 260 120" width="260" height="120" role="img">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset="100%" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="130" cy="104" rx="120" ry="12" fill="#2f5d3a"/>
+      <ellipse cx="130" cy="101" rx="104" ry="7" fill="#3f7a4c"/>
+      <g class="candle c1"><rect x="40" y="50" width="20" height="52" rx="3" fill="#6b3fa0"/><circle class="halo" cx="50" cy="38" r="16" fill="url(#glow)"/><path class="flame" d="M50 28 C55 36 55 42 50 46 C45 42 45 36 50 28Z" fill="#ffcf5a"/></g>
+      <g class="candle c2"><rect x="95" y="44" width="20" height="58" rx="3" fill="#6b3fa0"/><circle class="halo" cx="105" cy="32" r="16" fill="url(#glow)"/><path class="flame" d="M105 22 C110 30 110 36 105 40 C100 36 100 30 105 22Z" fill="#ffcf5a"/></g>
+      <g class="candle c3"><rect x="145" y="44" width="20" height="58" rx="3" fill="#e79bb8"/><path d="M155 38 l0 6" stroke="#333" stroke-width="2"/></g>
+      <g class="candle c4"><rect x="200" y="50" width="20" height="52" rx="3" fill="#6b3fa0"/><path d="M210 44 l0 6" stroke="#333" stroke-width="2"/></g>
+    </svg>
+  </div>
+  <p class="kicker">Second Sunday of Advent · Year B · 6 December 2026</p>
+  <h1>Voices in the Wilderness</h1>
+  <p class="sub">Two thousand years of Catholic commentary on <em>Isaiah 40</em>, <em>Psalm 85</em>, <em>2 Peter 3</em> and <em>Mark 1</em> — from Justin Martyr to Pope Leo XIV.</p>
+  <p class="stats" id="stats"></p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button role="tab" data-view="explorer" class="active">Verse Explorer</button>
+  <button role="tab" data-view="timeline">Timeline</button>
+  <button role="tab" data-view="threads">Thematic Threads</button>
+  <button role="tab" data-view="compare">Compare</button>
+  <a class="tablink" href="sources.html">Sources</a>
+</nav>
+
+<section class="filters" aria-label="Filters">
+  <input id="q" type="search" placeholder="Search quotations, authors, works…" aria-label="Search">
+  <div class="chips" id="eraChips"></div>
+  <select id="authorSel" aria-label="Author"><option value="">All authors</option></select>
+  <select id="typeSel" aria-label="Type">
+    <option value="">Quotations &amp; summaries</option>
+    <option value="quote">Direct quotations only</option>
+    <option value="summary">Summaries / interpretations only</option>
+  </select>
+  <button id="resetBtn" class="ghost">Reset</button>
+</section>
+
+<main id="main">
+  <section id="view-explorer" class="view active">
+    <div class="readingTabs" id="readingTabs"></div>
+    <div class="explorer">
+      <div class="scripture" id="scripture"></div>
+      <div class="commentary" id="commentary"></div>
+    </div>
+  </section>
+  <section id="view-timeline" class="view">
+    <p class="hint">Each dot is one entry, placed at the author's approximate floruit. Click a dot to read it. Coloured by reading.</p>
+    <div id="timeline" class="timeline"></div>
+    <div id="timelineDetail"></div>
+  </section>
+  <section id="view-threads" class="view">
+    <div id="threadTabs" class="threadTabs"></div>
+    <div id="threadBody"></div>
+  </section>
+  <section id="view-compare" class="view">
+    <p class="hint">Choose a verse, then two voices from different centuries to read side by side.</p>
+    <div class="compareCtl">
+      <select id="cmpVerse" aria-label="Verse"></select>
+    </div>
+    <div class="compareCols">
+      <div><select id="cmpA" aria-label="Left entry"></select><div id="cmpAOut"></div></div>
+      <div><select id="cmpB" aria-label="Right entry"></select><div id="cmpBOut"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="legend"><span class="badge q">Direct quotation</span> words copied exactly from the linked public-domain translation (or a short excerpt of a © Vatican text). <span class="badge s">Summary / interpretation</span> the editor's paraphrase — never presented as the author's words. <span class="badge n">Note</span> editorial context.</p>
+  <p>Scripture: Douay-Rheims (Challoner), public domain. The Mass text (NABRE, © CCD) is not reproduced — read it at the <a id="usccbLink" href="https://bible.usccb.org/bible/readings/120626.cfm">USCCB page for 6 December 2026</a>.</p>
+  <p>Patristic and medieval texts: 19th–early-20th-century public-domain translations. Papal texts © Libreria Editrice Vaticana, quoted briefly with links. Code: MIT. Built for <a href="https://poidh.xyz/base/bounty/1572">poidh bounty #1572</a>. Works offline — no trackers, no external requests.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+[
+{
+ "id": "justin-sun-sec-stay",
+ "date": "2025-02-26",
+ "title": "SEC and Justin Sun jointly ask court to pause fraud case after Sun's $75M World Liberty token purchases",
+ "category": "Crypto & Digital Assets",
+ "status": "Documented fact (public record)",
+ "summary": "The SEC and crypto entrepreneur Justin Sun filed a joint motion to stay the SEC's civil case against him so the parties could explore a potential resolution. Congressional Democrats noted Sun had bought $75 million of World Liberty Financial tokens ($30M in Nov. 2024 and $45M in Jan. 2025) and asked the SEC to explain the pause. The stay itself is a court record; any link between the purchases and the pause is an allegation.",
+ "people": ["Justin Sun", "Donald Trump"],
+ "organizations": ["U.S. Securities and Exchange Commission", "World Liberty Financial", "Tron", "Senate Banking Committee (minority)", "House Financial Services Committee (minority)"],
+ "amount_usd": 75000000,
+ "amount_label": "WLF tokens bought by Justin Sun (per congressional letter)",
+ "money_from": "Justin Sun",
+ "money_to": "World Liberty Financial",
+ "response": "The SEC described the stay as allowing the parties to explore a resolution; the letter's authors asked the SEC to explain the decision.",
+ "sources": [
+  {"outlet": "Cointelegraph", "title": "SEC asks court to stay case against Justin Sun for potential resolution", "url": "https://cointelegraph.com/news/sec-asks-stay-case-justin-sun-potential-resolution", "date": "2025-02-26", "kind": "news"},
+  {"outlet": "Senate Banking Committee Democrats", "title": "Letter to SEC on World Liberty Financial and Justin Sun", "url": "https://www.banking.senate.gov/imo/media/doc/wlf_sec_letter.pdf", "date": "2025-04-02", "kind": "congressional"}
+ ],
+ "tags": ["SEC", "World Liberty Financial", "enforcement"]
+},
+{
+ "id": "sec-crypto-cases-dropped",
+ "date": "2025-05-29",
+ "title": "SEC dismisses Binance case with prejudice amid broad retreat from crypto enforcement",
+ "category": "Crypto & Digital Assets",
+ "status": "Documented fact (public record)",
+ "summary": "The SEC dismissed its civil case against Binance with prejudice on May 29, 2025. Senate Democrats asked the SEC's inspector general to review the agency's decisions to drop or pause cases against crypto firms, listing matters involving Binance, Coinbase, Kraken, Ripple, Robinhood, Gemini, Yuga Labs, Consensys, Justin Sun/Tron, OpenSea and Uniswap. House Financial Services Democrats followed up with a further letter in January 2026. Critics point to the firms' ties to Trump-family ventures; the SEC has framed the shift as a change in regulatory approach.",
+ "people": ["Changpeng Zhao"],
+ "organizations": ["U.S. Securities and Exchange Commission", "Binance", "SEC Office of Inspector General", "House Financial Services Committee (minority)"],
+ "response": "The SEC has said it is changing its approach to crypto regulation rather than acting on any political basis.",
+ "sources": [
+  {"outlet": "Wolters Kluwer CCH (Securities Regulation Daily)", "title": "Trump pardon of Changpeng Zhao (report noting SEC dismissal)", "url": "https://business.cch.com/srd/20251023_SRD_Trump_pardon_Changpeng_Zhao.pdf", "date": "2025-10-23", "kind": "news"},
+  {"outlet": "Senate Banking Committee Democrats", "title": "Letter to SEC Inspector General", "url": "https://www.banking.senate.gov/imo/media/doc/secoig.pdf", "date": null, "kind": "congressional"},
+  {"outlet": "House Financial Services Committee Democrats", "title": "Letter to SEC on crypto enforcement", "url": "https://democrats-financialservices.house.gov/uploadedfiles/01.14.2026_ltr_sec_rfcryptoe.pdf", "date": "2026-01-14", "kind": "congressional"}
+ ],
+ "tags": ["SEC", "Binance", "enforcement"]
+},
+{
+ "id": "nvidia-amd-export-cut",
+ "date": "2025-08",
+ "title": "Nvidia and AMD reportedly agree to pay U.S. government 15% of China chip revenue to obtain export licenses",
+ "category": "Abuse of Power",
+ "status": "Documented fact (public record)",
+ "summary": "In August 2025 the administration began issuing licenses for Nvidia H20 and AMD MI308 chip sales to China after the companies reportedly agreed to give the U.S. government 15% of related revenue. The Congressional Research Service noted the arrangement may raise questions under the Constitution's Export Clause and the Export Control Reform Act's bar on license fees (50 U.S.C. 4815(c)). Nvidia CEO Jensen Huang had met with the President before the licenses were issued.",
+ "people": ["Donald Trump", "Jensen Huang"],
+ "organizations": ["Nvidia", "AMD", "U.S. Department of Commerce", "Congressional Research Service"],
+ "response": "The companies said they follow rules set by the U.S. government; the administration presented the deal as benefiting taxpayers.",
+ "sources": [
+  {"outlet": "Congressional Research Service", "title": "R48642: U.S. export controls and chip sales to China (updated Sept. 19, 2025)", "url": "https://www.congress.gov/crs-product/R48642", "date": "2025-09-19", "kind": "primary"},
+  {"outlet": "DatacenterDynamics", "title": "Nvidia and AMD agree to pay US govt 15% of China chip sales in order to obtain export licenses - report", "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-amd-agree-to-pay-us-govt-15-of-china-chip-sales-in-order-to-obtain-export-licenses-report/", "date": "2025-08", "kind": "news"}
+ ],
+ "tags": ["export controls", "chips", "China"]
+},
+{
+ "id": "trump-org-qatar-golf",
+ "date": "2025-04-30",
+ "title": "Trump-branded golf resort deal announced with Qatari government-owned developer",
+ "category": "Foreign Gifts & Deals",
+ "status": "Documented fact (public record)",
+ "summary": "Qatari Diar, a real estate company owned by Qatar's sovereign wealth fund, announced a strategic agreement with Saudi developer Dar Global to build a Trump International Golf Club and Trump-branded villas in Qatar. Reuters reported it as a sign the Trump Organization was continuing foreign business while Trump is president. Public Citizen's Robert Weissman later cited additional 2026 Dar Global deals in congressional testimony on emoluments concerns.",
+ "people": ["Donald Trump", "Eric Trump", "Robert Weissman"],
+ "organizations": ["Trump Organization", "Qatari Diar", "Dar Global", "Public Citizen"],
+ "response": "The Trump Organization said its agreement is with Dar Global, a private company, not with a foreign government.",
+ "sources": [
+  {"outlet": "Trump Organization (press release)", "title": "Qatari Diar signs strategic agreement with Dar Global to develop Trump International Golf Club and Trump Villas", "url": "https://www.trump.com/media/qatari-diar-signs-strategic-agreement-with-dar-global-to-develop-trump-international-golf-club-and-trump-villas-a-beachside-ultra-luxury-community-within-simaisma-masterplan", "date": "2025-04-30", "kind": "primary"},
+  {"outlet": "Reuters (via Economic Times, archived)", "title": "Trump company strikes Qatari golf resort deal in sign it's not holding back from foreign business", "url": "https://web-wp.archive.org/web/20250601104300/https://economictimes.indiatimes.com/news/international/saudi-arabia/trump-company-strikes-qatari-golf-resort-deal-in-sign-its-not-holding-back-from-foreign-business/articleshow/120786354.cms", "date": "2025-04-30", "kind": "news"},
+  {"outlet": "House Ways and Means Committee (testimony of Robert Weissman, Public Citizen)", "title": "Testimony, Feb. 10, 2026", "url": "https://waysandmeans.house.gov/wp-content/uploads/2026/02/Weissman-House-Ways-and-Means-02.10.26.pdf", "date": "2026-02-10", "kind": "congressional"}
+ ],
+ "tags": ["emoluments", "Qatar", "Trump Organization"]
+},
+{
+ "id": "milton-pardon",
+ "date": "2025-03-27",
+ "title": "Nikola founder Trevor Milton pardoned months after $1.8M+ in donations to Trump-aligned committee",
+ "category": "Pardons & Clemency",
+ "status": "Documented fact (public record)",
+ "summary": "Trevor Milton, convicted in 2022 of securities and wire fraud tied to Nikola, received a full pardon on March 27, 2025. FEC records reported by AP show Milton and his wife gave more than $1.8 million to the Trump 47 Committee in October 2024. Critics note the pardon wiped out restitution that prosecutors had sought for investors (in the hundreds of millions). The pardon and donations are public record; any connection between them is alleged by critics.",
+ "people": ["Trevor Milton", "Donald Trump"],
+ "organizations": ["Nikola", "Trump 47 Committee", "U.S. Department of Justice"],
+ "amount_usd": 1800000,
+ "amount_label": "Donations by Milton and his wife to Trump 47 Committee, Oct. 2024 (FEC, as reported)",
+ "money_from": "Trevor Milton",
+ "money_to": "Trump 47 Committee",
+ "response": "Milton has said he was railroaded by politically motivated prosecutors.",
+ "sources": [
+  {"outlet": "Office of California Governor Gavin Newsom", "title": "Trump criminals compendium (part 4)", "url": "https://www.gov.ca.gov/2026/06/16/trumpcriminals4/", "date": "2026-06-16", "kind": "primary"}
+ ],
+ "tags": ["pardon", "donors", "securities fraud"]
+},
+{
+ "id": "oge-director-removed",
+ "date": "2025-02-10",
+ "title": "Director of the Office of Government Ethics removed without stated cause",
+ "category": "Watchdogs & Oversight",
+ "status": "Documented fact (public record)",
+ "summary": "OGE Director David Huitema, confirmed for a five-year term in late 2024, was removed on Feb. 10, 2025. Sen. Adam Schiff wrote to White House Chief of Staff Susie Wiles and OPM about the abrupt removal. Doug Collins was later named acting head of both OGE and the Office of Special Counsel, whose head, Hampton Dellinger, was also removed.",
+ "people": ["David Huitema", "Adam Schiff", "Susie Wiles", "Doug Collins", "Hampton Dellinger"],
+ "organizations": ["U.S. Office of Government Ethics", "Office of Special Counsel", "White House"],
+ "response": "The White House did not give a public reason for the removal.",
+ "sources": [
+  {"outlet": "U.S. Office of Government Ethics", "title": "News releases", "url": "https://www.oge.gov/web/oge.nsf/News%20Releases", "date": null, "kind": "primary"},
+  {"outlet": "Office of Sen. Adam Schiff", "title": "Sen. Adam Schiff demands answers on Trump administration's abrupt removal of director of the U.S. Office of Government Ethics", "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-adam-schiff-demands-answers-on-trump-administrations-abrupt-removal-of-director-of-the-u-s-office-of-government-ethics/", "date": "2025-02-20", "kind": "congressional"},
+  {"outlet": "Office of Sen. Adam Schiff", "title": "Letter to Chief of Staff Wiles and Sec. Collins on OGE director firing", "url": "https://www.schiff.senate.gov/wp-content/uploads/2025/02/2025.02.20-Sen-Schiff-Letter-to-COS-Wiles-Sec-Collins-on-OGE-Director-Firing-2-1.pdf", "date": "2025-02-20", "kind": "congressional"},
+  {"outlet": "E&E News (POLITICO)", "title": "Trump fires government ethics boss", "url": "https://www.eenews.net/articles/trump-fires-government-ethics-boss/", "date": "2025-02-11", "kind": "news"}
+ ],
+ "tags": ["ethics office", "removal power"]
+},
+{
+ "id": "aryam-wlf-stake",
+ "date": "2025-01-16",
+ "title": "UAE-linked firm reportedly bought 49% of World Liberty Financial for $500M days before inauguration",
+ "category": "Foreign Gifts & Deals",
+ "status": "Documented fact (public record)",
+ "summary": "The Wall Street Journal reported, and a World Liberty spokesman confirmed to The New York Times on Feb. 1, 2026, that an investment firm tied to UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan agreed in January 2025 to a $500 million investment for a 49% stake in World Liberty Financial. The agreement was signed by Eric Trump. Two Tahnoon lieutenants reportedly joined World Liberty's board. Ethics experts raised concerns because the President negotiated with the UAE on matters including AI chips.",
+ "people": ["Eric Trump", "Tahnoon bin Zayed Al Nahyan", "Donald Trump", "Steve Witkoff"],
+ "organizations": ["World Liberty Financial", "Aryam Investment 1", "DT Marks DEFI LLC"],
+ "amount_usd": 500000000,
+ "amount_label": "Reported investment for 49% of World Liberty Financial",
+ "money_from": "Aryam Investment 1 (UAE-linked)",
+ "money_to": "World Liberty Financial",
+ "response": "World Liberty spokesman David Wachsman said the company made the deal because it was best for the company as it grows.",
+ "sources": [
+  {"outlet": "The New York Times", "title": "U.A.E. Firm Quietly Took Stake in the Trump Family's Crypto Company", "url": "https://vi.web-platforms-vi.nyti.nyt.net/2026/02/01/us/politics/trump-crypto-uae-world-liberty.html", "date": "2026-02-01", "kind": "news"}
+ ],
+ "tags": ["UAE", "World Liberty Financial", "foreign investment"]
+},
+{
+ "id": "mgx-usd1-binance",
+ "date": "2025-05",
+ "title": "Abu Dhabi's MGX uses $2B of Trump-family stablecoin USD1 for Binance investment",
+ "category": "Crypto & Digital Assets",
+ "status": "Documented fact (public record)",
+ "summary": "At a crypto conference in Dubai in May 2025, World Liberty executives disclosed that MGX, an Abu Dhabi investment firm chaired by Sheikh Tahnoon, would use $2 billion worth of World Liberty's USD1 stablecoin to fund an investment in Binance. The NYT reported the deal was positioned to generate tens of millions of dollars a year for World Liberty. Sens. Warren and Slotkin later asked inspectors general to investigate links to a U.S. decision on AI-chip exports to the UAE.",
+ "people": ["Eric Trump", "Zach Witkoff", "Tahnoon bin Zayed Al Nahyan"],
+ "organizations": ["MGX", "Binance", "World Liberty Financial"],
+ "amount_usd": 2000000000,
+ "amount_label": "USD1 stablecoin used for MGX investment in Binance",
+ "money_from": "MGX",
+ "money_to": "Binance (settled in World Liberty's USD1)",
+ "sources": [
+  {"outlet": "The New York Times", "title": "U.A.E. Firm Quietly Took Stake in the Trump Family's Crypto Company", "url": "https://vi.web-platforms-vi.nyti.nyt.net/2026/02/01/us/politics/trump-crypto-uae-world-liberty.html", "date": "2026-02-01", "kind": "news"},
+  {"outlet": "Senate Banking Committee Democrats", "title": "Warren, Slotkin call for investigation into Trump officials cashing in on foreign crypto deals", "url": "https://www.banking.senate.gov/newsroom/minority/warren-slotkin-call-for-investigation-into-extent-of-donald-trump-trump-family-and-senior-trump-administration-officials-cashing-in-on-foreign-crypto-deals", "date": "2025-09-24", "kind": "congressional"}
+ ],
+ "tags": ["UAE", "stablecoin", "USD1", "Binance"]
+},
+{
+ "id": "uae-chips-wlf",
+ "date": "2025-09-15",
+ "title": "NYT reports UAE chip-export approval intertwined with Trump-team crypto windfall; senators seek IG probes",
+ "category": "Foreign Gifts & Deals",
+ "status": "Allegation (reported)",
+ "summary": "A New York Times investigation reported that, around the time the administration approved exports of advanced AI chips to the UAE, an Emirati government-backed firm made a $2 billion USD1 deal benefiting World Liberty Financial. Sens. Elizabeth Warren and Elissa Slotkin asked the Commerce and State inspectors general and OGE to investigate the roles of envoy Steve Witkoff and AI/crypto adviser David Sacks. Warren and Sen. Chris Murphy later questioned the reliability of Witkoff's financial disclosure.",
+ "people": ["Steve Witkoff", "David Sacks", "Elizabeth Warren", "Elissa Slotkin", "Chris Murphy", "Tahnoon bin Zayed Al Nahyan"],
+ "organizations": ["World Liberty Financial", "U.S. Department of Commerce", "U.S. Department of State", "U.S. Office of Government Ethics", "G42"],
+ "response": "Officials have publicly defended the chip deal on its merits; the White House has said Witkoff's business activities are unrelated to his diplomatic work.",
+ "sources": [
+  {"outlet": "Senate Banking Committee Democrats", "title": "Warren, Slotkin call for investigation into extent of Donald Trump, Trump family, and senior officials cashing in on foreign crypto deals", "url": "https://www.banking.senate.gov/newsroom/minority/warren-slotkin-call-for-investigation-into-extent-of-donald-trump-trump-family-and-senior-trump-administration-officials-cashing-in-on-foreign-crypto-deals", "date": "2025-09-24", "kind": "congressional"},
+  {"outlet": "Office of Sen. Elizabeth Warren", "title": "Warren, Murphy letter to White House and OGE on Witkoff financial disclosures", "url": "https://www.warren.senate.gov/imo/media/doc/warren_murphy_letter_to_white_house_oge_on_witkoff_financial_disclosures.pdf", "date": "2025-11-17", "kind": "congressional"}
+ ],
+ "tags": ["UAE", "AI chips", "World Liberty Financial", "conflict of interest"]
+},
+{
+ "id": "trump-2026-oge-disclosure",
+ "date": "2026-06-30",
+ "title": "President's 2025 financial disclosure shows roughly $1.4 billion from crypto ventures",
+ "category": "Ethics & Disclosures",
+ "status": "Documented fact (public record)",
+ "summary": "OGE released the President's 927-page annual financial disclosure for calendar 2025 on June 30, 2026. Reporting and congressional letters summarizing the form put crypto-linked income at about $1.4 billion, including about $635 million in royalties tied to the $TRUMP memecoin via Celebration Coins and hundreds of millions from World Liberty Financial token sales. Sen. Warren asked for an updated disclosure covering 2026. Figures are as reported from the filing; the form reports some items only in ranges.",
+ "people": ["Donald Trump", "Elizabeth Warren"],
+ "organizations": ["U.S. Office of Government Ethics", "World Liberty Financial", "CIC Digital LLC", "Celebration Coins", "DT Marks DEFI LLC", "Trump Organization"],
+ "amount_usd": 1400000000,
+ "amount_label": "Reported 2025 crypto-linked income (approx.)",
+ "money_from": "Crypto ventures (memecoin, World Liberty Financial)",
+ "money_to": "Donald Trump",
+ "response": "The Trump Organization said the filing underscores its commitment to transparency; the White House has rejected conflict-of-interest claims, saying the businesses are run by the President's children.",
+ "sources": [
+  {"outlet": "Senate Banking Committee Democrats", "title": "Letter to Thune and Schumer re crypto ethics", "url": "https://www.banking.senate.gov/imo/media/doc/20260713_letter_to_thune_schumer_re_crypto_ethicspdf.pdf", "date": "2026-07-13", "kind": "congressional"},
+  {"outlet": "Senate Banking Committee Democrats", "title": "Warren requests President Trump's updated financial disclosures", "url": "https://www.banking.senate.gov/newsroom/minority/warren-requests-president-trumps-updated-financial-disclosures-covering-full-first-half-of-2026-as-senate-considers-crypto-legislation", "date": "2026-07-16", "kind": "congressional"},
+  {"outlet": "PolitiFact (via Poynter)", "title": "Trump says the stock market drove his 2025 income gains. His financial disclosure tells a different story.", "url": "https://www.poynter.org/fact-checking/2026/trump-stock-market-2025-income-crypto-fact-check/", "date": "2026-07", "kind": "news"}
+ ],
+ "tags": ["OGE 278e", "financial disclosure", "crypto", "memecoin"]
+},
+{
+ "id": "witkoff-107m-disclosure",
+ "date": "2026-09",
+ "title": "Envoy Steve Witkoff's disclosure reports ~$107M in 2025 from holding company tied to World Liberty stake",
+ "category": "Ethics & Disclosures",
+ "status": "Documented fact (public record)",
+ "summary": "Special envoy Steve Witkoff's 2026 annual OGE 278e, first reported by Bloomberg in September 2026, lists about $106.9 million in 2025 distributions from Witkoff Holdings LLC (about $68.9M cash and $38.1M crypto), up from about $34.4M the prior year. The holding company held his World Liberty Financial stake as well as real estate and other businesses; the form does not break out how much came from crypto.",
+ "people": ["Steve Witkoff", "Zach Witkoff"],
+ "organizations": ["Witkoff Holdings LLC", "World Liberty Financial", "White House"],
+ "amount_usd": 106938819,
+ "amount_label": "2025 distributions from Witkoff Holdings LLC (per OGE 278e as reported)",
+ "money_from": "Witkoff Holdings LLC",
+ "money_to": "Steve Witkoff",
+ "response": "The White House said Witkoff has fully divested from World Liberty Financial and that his prior business activities are unrelated to his diplomatic work.",
+ "sources": [
+  {"outlet": "Bloomberg Government", "title": "Witkoff reports $107 million from entity that held crypto stake", "url": "https://news.bgov.com/bloomberg-government-news/search?topic=00000152-e728-da6a-abd2-ef3c86230000", "date": "2026-09", "kind": "news"},
+  {"outlet": "567politics", "title": "Witkoff's latest filing shows $107 million from his holding company, including $38 million in crypto", "url": "https://www.567politics.com/news/steve-witkoff-financial-disclosures-world-liberty-107-million-divestment-november-2026", "date": "2026-11", "kind": "news"}
+ ],
+ "tags": ["OGE 278e", "World Liberty Financial", "envoy"]
+},
+{
+ "id": "santos-commutation",
+ "date": "2025-10-17",
+ "title": "George Santos's 87-month fraud sentence commuted, including restitution",
+ "category": "Pardons & Clemency",
+ "status": "Documented fact (public record)",
+ "summary": "Former Rep. George Santos, who pleaded guilty to wire fraud and aggravated identity theft involving campaign donors, had his sentence commuted to time served on Oct. 17, 2025, after about 84 days in prison. The clemency warrant also cancels any further fines, restitution, probation or supervised release; Santos had agreed to $373,750 in restitution and $205,003 in forfeiture. His conviction stands.",
+ "people": ["George Santos", "Donald Trump", "Ed Martin"],
+ "organizations": ["U.S. Department of Justice (Office of the Pardon Attorney)"],
+ "amount_usd": 373750,
+ "amount_label": "Restitution Santos had agreed to pay (cancelled by commutation)",
+ "response": "Trump called Santos 'somewhat of a rogue' and said the sentence was excessive.",
+ "sources": [
+  {"outlet": "U.S. Department of Justice (Office of the Pardon Attorney)", "title": "Executive grant of clemency: George Anthony Devolder Santos", "url": "https://akamai-staging.justice.gov/pardon/media/1416476/dl?inline", "date": "2025-10-17", "kind": "primary"},
+  {"outlet": "Associated Press (via WVLT)", "title": "Trump says he has commuted sentence of former US Rep. George Santos in federal fraud case", "url": "https://www.wvlt.tv/2025/10/17/trump-says-he-has-commuted-sentence-former-us-rep-george-santos-federal-fraud-case/", "date": "2025-10-17", "kind": "news"}
+ ],
+ "tags": ["commutation", "Republican officials", "fraud"]
+},
+{
+ "id": "fcpa-pause-eo",
+ "date": "2025-02-10",
+ "title": "Executive order pauses new Foreign Corrupt Practices Act enforcement for 180 days",
+ "category": "Justice Department",
+ "status": "Documented fact (public record)",
+ "summary": "Executive Order 14209 directed the Attorney General to stop initiating new FCPA investigations or enforcement actions for 180 days (extendable by another 180), except for individual exceptions, and to review all existing FCPA matters. The order says FCPA enforcement had been stretched beyond proper bounds and harmed U.S. economic competitiveness. Anti-corruption groups criticised it as weakening foreign-bribery enforcement.",
+ "people": ["Donald Trump", "Pam Bondi"],
+ "organizations": ["White House", "U.S. Department of Justice"],
+ "response": "The order frames the change as protecting American economic and national security interests.",
+ "sources": [
+  {"outlet": "The White House", "title": "Pausing Foreign Corrupt Practices Act Enforcement to Further American Economic and National Security", "url": "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-economic-and-national-security/", "date": "2025-02-10", "kind": "primary"},
+  {"outlet": "Federal Register (govinfo)", "title": "Executive Order 14209", "url": "https://www.govinfo.gov/content/pkg/FR-2025-02-14/pdf/2025-02736.pdf", "date": "2025-02-14", "kind": "primary"}
+ ],
+ "tags": ["FCPA", "bribery", "executive order"]
+},
+{
+ "id": "bove-whistleblower",
+ "date": "2025-06-24",
+ "title": "DOJ whistleblower alleges Emil Bove suggested ignoring court orders on deportation flights",
+ "category": "Justice Department",
+ "status": "Allegation (reported)",
+ "summary": "Former DOJ attorney Erez Reuveni, fired in April 2025 after acknowledging in court that Kilmar Abrego Garcia had been wrongly deported, filed a whistleblower disclosure alleging that then-senior DOJ official Emil Bove said at a March 14, 2025 meeting that DOJ might need to tell courts to ignore any order blocking Alien Enemies Act removals. Texts and emails released by his lawyers were reported by The Washington Post as supporting his account. Bove was confirmed to the Third Circuit in July 2025.",
+ "people": ["Erez Reuveni", "Emil Bove", "Kilmar Abrego Garcia", "Pam Bondi"],
+ "organizations": ["U.S. Department of Justice", "Senate Judiciary Committee", "Government Accountability Project"],
+ "response": "The Justice Department and Bove denied Reuveni's account; Bove told senators he did not recall making the remark.",
+ "sources": [
+  {"outlet": "Government Accountability Project (republishing The Washington Post)", "title": "Texts, emails bolster whistleblower account of DOJ defying court order", "url": "https://whistleblower.org/in-the-news/the-washington-post-texts-emails-bolster-whistleblower-account-of-doj-defying-court-order/", "date": "2025-07", "kind": "news"},
+  {"outlet": "Office of Sen. Sheldon Whitehouse", "title": "Updated ethics complaint regarding Emil Bove (Sept. 4, 2025)", "url": "https://www.whitehouse.senate.gov/wp-content/uploads/2025/09/2025-09-04-Emil-Bove-NY-Bar-Complaint-Followup-Letter-FINAL.pdf", "date": "2025-09-04", "kind": "congressional"}
+ ],
+ "tags": ["whistleblower", "court orders", "Alien Enemies Act"]
+},
+{
+ "id": "boasberg-contempt",
+ "date": "2025-04-16",
+ "title": "Judge finds probable cause of criminal contempt over deportation flights; appeals court later halts inquiry",
+ "category": "Justice Department",
+ "status": "Ongoing investigation/litigation",
+ "summary": "Chief Judge James Boasberg (D.D.C.) found on April 16, 2025 that the government's actions on March 15-16, 2025, when two planeloads of men covered by his order were transferred to a Salvadoran prison, showed 'willful disregard' sufficient for probable cause of criminal contempt. A D.C. Circuit panel later vacated or halted the inquiry, and further appellate proceedings followed. The government maintains it did not violate the order.",
+ "people": ["James Boasberg", "Drew Ensign"],
+ "organizations": ["U.S. District Court for D.C.", "U.S. Court of Appeals for the D.C. Circuit", "U.S. Department of Justice", "Department of Homeland Security", "ACLU"],
+ "response": "The Justice Department says it complied with the court's order and that the order did not cover planes already outside U.S. airspace.",
+ "sources": [
+  {"outlet": "U.S. House (Rep. Al Green), H. Res. 415 quoting the memorandum opinion", "title": "H. Res. 415", "url": "https://algreen.house.gov/sites/evo-subsites/algreen.house.gov/files/evo-media-document/h.res_.415-articles-of-impeachment-against-donald-john-trump.pdf", "date": "2025-05-15", "kind": "congressional"},
+  {"outlet": "The Washington Post (via Pioneer Press)", "title": "Judge threatens contempt probe", "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=15d6ad1c-2910-4736-9ab0-227c3bd4c7b6", "date": "2025-04-17", "kind": "news"}
+ ],
+ "tags": ["contempt", "court orders", "Alien Enemies Act"]
+},
+{
+ "id": "law-firm-deals",
+ "date": "2025-04-11",
+ "title": "Nine major law firms pledge $940M in pro bono work in deals to avoid executive orders",
+ "category": "Abuse of Power",
+ "status": "Documented fact (public record)",
+ "summary": "After executive orders targeting firms such as Perkins Coie and Paul Weiss, nine firms struck deals with the White House: Paul Weiss ($40M), Skadden, Willkie Farr, Milbank and Cadwalader ($100M each), and Kirkland & Ellis, Latham & Watkins, Simpson Thacher and A&O Shearman ($125M each), totalling about $940 million in pro bono pledges, per Reuters. Democratic lawmakers wrote to the firms calling the deals potentially unlawful. In a Nov. 2026 letter to lawmakers, Kirkland reported about $11.8M of work for federal agencies and said there was no written agreement.",
+ "people": ["Donald Trump", "Boris Epshteyn", "Dave Min"],
+ "organizations": ["Paul, Weiss", "Skadden", "Willkie Farr & Gallagher", "Milbank", "Cadwalader", "Kirkland & Ellis", "Latham & Watkins", "Simpson Thacher", "A&O Shearman"],
+ "amount_usd": 940000000,
+ "amount_label": "Total pro bono services pledged by nine firms",
+ "money_from": "Nine law firms (in-kind)",
+ "money_to": "Administration-supported causes",
+ "response": "The firms said they looked forward to a constructive relationship; Kirkland denied any quid pro quo. The White House says the work has benefited veterans and law enforcement.",
+ "sources": [
+  {"outlet": "Reuters (via WNCY)", "title": "Trump says five more law firms agree to pro bono work for common causes", "url": "https://wncy.com/2025/04/11/trump-says-five-more-law-firms-agree-to-pro-bono-work-for-common-causes/", "date": "2025-04-11", "kind": "news"},
+  {"outlet": "Office of Rep. Dave Min", "title": "Firms that caved to Trump are helping him break the law, Dems warn", "url": "https://min.house.gov/media/in-the-news/firms-caved-trump-are-helping-him-break-law-dems-warn", "date": "2025-05", "kind": "congressional"},
+  {"outlet": "Above the Law", "title": "Kirkland's $125 million Trump deal was never written down, but the hours sure were", "url": "https://abovethelaw.com/2026/11/kirklands-125-million-trump-deal-was-never-written-down-but-the-hours-sure-were/", "date": "2026-11", "kind": "news"}
+ ],
+ "tags": ["law firms", "executive orders", "coercion"]
+},
+{
+ "id": "osc-shutdown-hatch-act",
+ "date": "2026",
+ "title": "Office of Special Counsel finds shutdown messaging by agencies may have violated Hatch Act but closes cases",
+ "category": "Watchdogs & Oversight",
+ "status": "Official finding/ruling",
+ "summary": "After over 1,000 complaints about partisan messages on agency websites and emails blaming Democrats for the fall 2025 government shutdown (raised by House Oversight Democrats on Oct. 2, 2025), the Office of Special Counsel issued an assessment calling some messaging 'inflammatory' and potentially in violation of the Hatch Act. OSC declined to pursue discipline, citing agencies' reasonable reliance on an ambiguous 2024 OSC advisory.",
+ "people": ["Robert Garcia", "Jamieson Greer"],
+ "organizations": ["Office of Special Counsel", "Department of Housing and Urban Development", "House Oversight Committee (minority)"],
+ "response": "Administration officials said the wording referred to ideology rather than a party; OSC found disciplinary action not warranted.",
+ "sources": [
+  {"outlet": "FEDweek", "title": "OSC finds 'inflammatory' partisan messaging on shutdown may have violated Hatch Act, but declines to pursue charges", "url": "https://www.fedweek.com/issue-briefs/osc-finds-inflammatory-partisan-messaging-on-shutdown-may-have-violated-hatch-act-but-declines-to-pursue-charges/", "date": "2026", "kind": "news"},
+  {"outlet": "House Oversight Committee Democrats", "title": "Letter to Acting Special Counsel Jamieson Greer (Oct. 2, 2025)", "url": "https://oversightdemocrats.house.gov/download/letter-to-the-honorable-jamieson-greer-acting-special-counsel-united-states-office-of-special-counsel?download=1", "date": "2025-10-02", "kind": "congressional"}
+ ],
+ "tags": ["Hatch Act", "shutdown", "OSC"]
+},
+{
+ "id": "slaughter-ftc-ruling",
+ "date": "2026-06-29",
+ "title": "Supreme Court upholds firing of FTC commissioner, overruling Humphrey's Executor",
+ "category": "Watchdogs & Oversight",
+ "status": "Official finding/ruling",
+ "summary": "In March 2025 the President removed Democratic FTC Commissioners Rebecca Slaughter and Alvaro Bedoya, citing their 'continued service' as inconsistent with administration priorities. On June 29, 2026, in Trump v. Slaughter, the Supreme Court ruled 6-3 that the FTC Act's for-cause removal protection is unconstitutional, overruling Humphrey's Executor (1935). The dissent said the ruling gives the President extraordinary removal power over independent agencies.",
+ "people": ["Rebecca Slaughter", "Alvaro Bedoya", "John Roberts", "Sonia Sotomayor", "Donald Trump"],
+ "organizations": ["Federal Trade Commission", "U.S. Supreme Court"],
+ "sources": [
+  {"outlet": "Legal 500", "title": "Supreme Court affirms presidential power to fire executive agency officials at will", "url": "https://www.legal500.com/intelligence/united-states/government-public-sector/supreme-court-affirms-presidential-power-to-fire-executive-agency-officials-at-will", "date": "2026-11", "kind": "news"},
+  {"outlet": "Wilson Sonsini", "title": "The FTC after Slaughter: what businesses need to understand", "url": "https://www.wsgr.com/print/v2/content/49073493/The-FTC-After-Slaughter%3A-What-Businesses-Need-to-Understand.pdf", "date": "2026-07-10", "kind": "news"}
+ ],
+ "tags": ["removal power", "independent agencies", "Supreme Court"]
+},
+{
+ "id": "cook-fed-ruling",
+ "date": "2026-06-29",
+ "title": "Supreme Court lets Fed Governor Lisa Cook keep her seat while challenge to attempted firing proceeds",
+ "category": "Abuse of Power",
+ "status": "Official finding/ruling",
+ "summary": "The President moved to fire Federal Reserve Governor Lisa Cook in 2025. On June 29, 2026, the same day as Trump v. Slaughter, the Supreme Court in Trump v. Cook ruled that Cook may remain in her job while her challenge proceeds, treating the Federal Reserve as an exception to at-will removal.",
+ "people": ["Lisa Cook", "Donald Trump"],
+ "organizations": ["Federal Reserve Board", "U.S. Supreme Court"],
+ "response": "The administration had argued it had cause to remove Cook; Cook disputes the basis and contends the removal was unlawful.",
+ "sources": [
+  {"outlet": "Legal 500", "title": "Supreme Court affirms presidential power to fire executive agency officials at will", "url": "https://www.legal500.com/intelligence/united-states/government-public-sector/supreme-court-affirms-presidential-power-to-fire-executive-agency-officials-at-will", "date": "2026-11", "kind": "news"},
+  {"outlet": "DLA Piper (via American Legal Digest)", "title": "Supreme Court overrules Humphrey's Executor, upholds Federal Reserve independence", "url": "https://digest.law/contract-law/legal-effects-and-enforcement/liability-of-estate-representatives/executors-and-administrators/sources/supreme-court-overrules-humphreys-executor-upholds-federal-reserve-independence/", "date": "2026-07-02", "kind": "news"}
+ ],
+ "tags": ["Federal Reserve", "removal power", "Supreme Court"]
+}
+]

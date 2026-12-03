@@ -1,0 +1,200 @@
+{
+ "_meta": {
+  "accessed": "2026-12-03",
+  "formula": "HS = stakes x (leadBlown + dagger + home + rival + seedGap*2). stakes: playoff 2, regular season 1. dagger: 7 if the game was decided in the final 5:00 of regulation or in OT. home: 3. rival: 3 for an NFC East opponent. seedGap: (opponent seed - Dallas seed) when Dallas lost as the higher seed and both seeds are verified, else 0."
+ },
+ "games": [
+  {
+   "id": "2007-div-nyg",
+   "date": "2008-01-13",
+   "season": 2007,
+   "round": "NFC Divisional",
+   "opp": "New York Giants",
+   "home": true,
+   "rival": true,
+   "dal": 17,
+   "oppScore": 21,
+   "stakes": 2,
+   "leadBlown": 3,
+   "dagger": true,
+   "dalSeed": 1,
+   "oppSeed": 5,
+   "story": "13-3 and the NFC's No. 1 seed after sweeping the Giants in the regular season. Dallas led 17-14 after three quarters; Brandon Jacobs scored early in the fourth; Romo's last heave was intercepted in the end zone with 9 seconds left. The Giants went on to win the Super Bowl.",
+   "facts": [
+    "First NFC No. 1 seed eliminated in the divisional round since the 1990 format (Wikipedia)",
+    "Tied the NFL record of six straight playoff losses (Wikipedia)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/200801130dal.htm",
+    "https://en.wikipedia.org/wiki/2007_Dallas_Cowboys_season",
+    "https://en.wikipedia.org/wiki/2007%E2%80%9308_NFL_playoffs"
+   ]
+  },
+  {
+   "id": "2026-tg-phi",
+   "date": "2026-11-26",
+   "season": 2026,
+   "round": "Week 12 — Thanksgiving",
+   "opp": "Philadelphia Eagles",
+   "home": true,
+   "rival": true,
+   "dal": 38,
+   "oppScore": 39,
+   "stakes": 1,
+   "leadBlown": 21,
+   "dagger": true,
+   "story": "Up 28-10 at half and 31-10 in the third, at home, on Thanksgiving, against Philadelphia. A blocked punt went back for a touchdown, a 4th-and-1 sack with 55 seconds left gave the ball back, and the Eagles kicked the winner with 2 seconds left. Dallas never trailed until the final kick.",
+   "facts": [
+    "Biggest blown lead in Thanksgiving history: 21 points (AP)",
+    "NFL record: 4th home loss in a season while scoring 30+ (AP)",
+    "Dropped Dallas to 5-7 (PFR)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/202611260dal.htm",
+    "https://www.thescore.com/nfl/news/3667568"
+   ]
+  },
+  {
+   "id": "2016-div-gb",
+   "date": "2017-01-15",
+   "season": 2016,
+   "round": "NFC Divisional",
+   "opp": "Green Bay Packers",
+   "home": true,
+   "rival": false,
+   "dal": 31,
+   "oppScore": 34,
+   "stakes": 2,
+   "leadBlown": 0,
+   "dagger": true,
+   "dalSeed": 1,
+   "oppSeed": 4,
+   "story": "The rookie-led 13-3 No. 1 seed fell behind 21-3, clawed back to tie it 28-28 and 31-31 with 35 seconds left — then Mason Crosby hit a 51-yarder as time expired.",
+   "facts": [
+    "Extended the NFC Championship Game drought to 22 seasons (Wikipedia)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/201701150dal.htm",
+    "https://en.wikipedia.org/wiki/2016_Dallas_Cowboys_season"
+   ]
+  },
+  {
+   "id": "2014-div-gb",
+   "date": "2015-01-11",
+   "season": 2014,
+   "round": "NFC Divisional",
+   "opp": "Green Bay Packers",
+   "home": false,
+   "rival": false,
+   "dal": 21,
+   "oppScore": 26,
+   "stakes": 2,
+   "leadBlown": 8,
+   "dagger": true,
+   "story": "Dallas led 21-13 in the third. Down 26-21 with 4:42 left, Dez Bryant went up on 4th down and came down at the 1 — ruled a catch, overturned on review. Turnover on downs; Dallas never got the ball back.",
+   "facts": [
+    "The NFL changed its catch rule in 2018 (Wikipedia, 'Dez Caught It')"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/201501110gnb.htm",
+    "https://en.wikipedia.org/wiki/Dez_Caught_It"
+   ]
+  },
+  {
+   "id": "2006-wc-sea",
+   "date": "2007-01-06",
+   "season": 2006,
+   "round": "NFC Wild Card",
+   "opp": "Seattle Seahawks",
+   "home": false,
+   "rival": false,
+   "dal": 20,
+   "oppScore": 21,
+   "stakes": 2,
+   "leadBlown": 7,
+   "dagger": true,
+   "story": "Up 20-13 with ten minutes left, Dallas gave up a safety and a 37-yard touchdown. Then, trailing 21-20 with 1:19 to go, a 19-yard field goal: holder Tony Romo fumbled the snap and was tackled short.",
+   "facts": [
+    "Winning margin: 1 point"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/200701060sea.htm",
+    "https://en.wikipedia.org/wiki/2006_Dallas_Cowboys_season",
+    "https://en.wikipedia.org/wiki/Tony_Romo"
+   ]
+  },
+  {
+   "id": "2023-wc-gb",
+   "date": "2024-01-14",
+   "season": 2023,
+   "round": "NFC Wild Card",
+   "opp": "Green Bay Packers",
+   "home": true,
+   "rival": false,
+   "dal": 32,
+   "oppScore": 48,
+   "stakes": 2,
+   "leadBlown": 0,
+   "dagger": false,
+   "dalSeed": 2,
+   "oppSeed": 7,
+   "story": "12-5, division champs, a 16-game home winning streak — and the 9-8 Packers led 27-0 in the second quarter and 48-16 in the fourth.",
+   "facts": [
+    "First team to lose to a No. 7 seed since the 2020 expansion (Wikipedia)",
+    "First team ever with 12+ wins in three straight seasons without reaching a conference championship game (Wikipedia)",
+    "Snapped Dallas's 16-game home winning streak (Wikipedia, Cowboys–Packers rivalry)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/202401140dal.htm",
+    "https://en.wikipedia.org/wiki/2023_Dallas_Cowboys_season",
+    "https://en.wikipedia.org/wiki/2023_Green_Bay_Packers_season",
+    "https://en.wikipedia.org/wiki/Cowboys-Packers_rivalry"
+   ]
+  },
+  {
+   "id": "2026-w8-ari",
+   "date": "2026-11-01",
+   "season": 2026,
+   "round": "Week 8",
+   "opp": "Arizona Cardinals",
+   "home": true,
+   "rival": false,
+   "dal": 30,
+   "oppScore": 33,
+   "stakes": 1,
+   "leadBlown": 14,
+   "dagger": true,
+   "ot": true,
+   "story": "A 14-point fourth-quarter lead at home evaporated; Arizona won 33-30 in overtime. Four weeks later it would happen again, worse.",
+   "facts": [
+    "Matched the franchise record for a blown 4th-quarter lead (AP)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/teams/dal/2026.htm",
+    "https://www.thescore.com/nfl/news/3667568"
+   ]
+  },
+  {
+   "id": "2021-wc-sf",
+   "date": "2022-01-16",
+   "season": 2021,
+   "round": "NFC Wild Card",
+   "opp": "San Francisco 49ers",
+   "home": true,
+   "rival": false,
+   "dal": 17,
+   "oppScore": 23,
+   "stakes": 2,
+   "leadBlown": 0,
+   "dagger": false,
+   "story": "A 12-5 division champion that scored 530 regular-season points fell behind 23-7 at home, got within 23-17 with eight minutes left, and went no further.",
+   "facts": [
+    "Dallas scored 530 regular-season points in 2021 (PFR)"
+   ],
+   "src": [
+    "https://www.pro-football-reference.com/boxscores/202201160dal.htm",
+    "https://www.pro-football-reference.com/teams/dal/"
+   ]
+  }
+ ]
+}

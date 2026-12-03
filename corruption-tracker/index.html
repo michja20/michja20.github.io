@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Trust Ledger — American Political Corruption Tracker (poidh bounty #1577)</title>
+<meta name="description" content="Open, source-linked database of reported corruption, conflicts of interest and abuses of power since Jan 20, 2025. Every record links to original reporting or public records and is labelled allegation, documented fact, ongoing investigation or official finding.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Public Trust Ledger — American Political Corruption Tracker">
+<meta property="og:description" content="Source-linked, status-labelled records of reported corruption and abuses of power since Jan 20, 2025. Built for poidh bounty #1577. Open data (CC BY 4.0).">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Public Trust Ledger — poidh bounty #1577">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Public Trust Ledger — American Political Corruption Tracker">
+<meta name="twitter:description" content="Source-linked, status-labelled records since Jan 20, 2025. poidh bounty #1577.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b4232c'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h10' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div>
+      <h1>Public Trust Ledger</h1>
+      <p class="tag">An open, source-linked tracker of reported corruption, conflicts of interest and abuses of power — Trump administration &amp; Republican officials, since Jan&nbsp;20,&nbsp;2025</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <a class="bounty-pill" href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">poidh bounty #1577 ↗</a>
+    <a class="btn small" href="data/records.json" download>JSON</a>
+    <a class="btn small" href="data/records.csv" download>CSV</a>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" data-tab="explore" aria-selected="true">Explore</button>
+  <button role="tab" data-tab="timeline">Timeline</button>
+  <button role="tab" data-tab="network">Network</button>
+  <button role="tab" data-tab="money">Follow the money</button>
+  <button role="tab" data-tab="profiles">Profiles</button>
+  <button role="tab" data-tab="sources">Sources &amp; credit</button>
+  <button role="tab" data-tab="about">About</button>
+</nav>
+
+<div class="notice">Records are short factual summaries written for this project with direct links to the original reporting and documents. <strong>Read the originals</strong> — the journalists and public bodies who did the work are credited on every record. Inclusion does not mean wrongdoing has been proven; check each record's status label.</div>
+
+<section class="filters" id="filters" aria-label="Filters">
+  <input id="q" type="search" placeholder="Search people, organizations, outlets, keywords…" aria-label="Search records">
+  <select id="fcat" aria-label="Category"><option value="">All categories</option></select>
+  <select id="fyear" aria-label="Year"><option value="">All years</option></select>
+  <div class="chips" id="fstatus" aria-label="Status filter"></div>
+  <button class="btn ghost small" id="reset">Reset</button>
+</section>
+
+<main id="main">
+  <section class="panel" id="tab-explore">
+    <div class="stats" id="stats"></div>
+    <div class="row-between">
+      <p class="count" id="count"></p>
+      <div class="seg" role="group" aria-label="View">
+        <button id="vTable" class="on">Table</button><button id="vCards">Cards</button>
+      </div>
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <section class="panel" id="tab-timeline" hidden>
+    <p class="hint">Chronological view of the filtered records. Partial dates (month or year only) are shown as the source gives them.</p>
+    <div id="timeline" class="timeline"></div>
+  </section>
+
+  <section class="panel" id="tab-network" hidden>
+    <p class="hint">People and organizations linked by appearing in the same record. Larger circles appear in more records. A link means two names appear together in sourced reporting — <strong>not</strong> that either did anything wrong. Click a node to open its profile.</p>
+    <div class="net-controls">
+      <label><input type="checkbox" id="netPeople" checked> People</label>
+      <label><input type="checkbox" id="netOrgs" checked> Organizations</label>
+      <label>Min. records <select id="netMin"><option>1</option><option selected>2</option><option>3</option></select></label>
+    </div>
+    <div class="net-wrap"><svg id="net" viewBox="0 0 1000 640" role="img" aria-label="Relationship network"></svg><div id="netTip" class="tip" hidden></div></div>
+  </section>
+
+  <section class="panel" id="tab-money" hidden>
+    <p class="hint">Only dollar figures stated in a cited source are shown. The figures measure different things (donations, reported income, investments, pledges, restitution) and <strong>must not be added together</strong>. Bar length uses a log scale.</p>
+    <div id="money"></div>
+  </section>
+
+  <section class="panel" id="tab-profiles" hidden>
+    <div class="profiles">
+      <aside class="plist">
+        <input id="pq" type="search" placeholder="Filter names…" aria-label="Filter profiles">
+        <div class="seg small" role="group"><button id="pPeople" class="on">People</button><button id="pOrgs">Organizations</button></div>
+        <ul id="plist"></ul>
+      </aside>
+      <div id="profile" class="profile"><p class="hint">Select a person or organization.</p></div>
+    </div>
+  </section>
+
+  <section class="panel" id="tab-sources" hidden>
+    <div id="sources"></div>
+  </section>
+
+  <section class="panel prose" id="tab-about" hidden>
+    <h2>About this project</h2>
+    <p>Public Trust Ledger was built as an entry for <a href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">poidh.xyz bounty #1577 — “Build an American Political Corruption Tracker”</a>. It is free, open source, and runs as a static site with no tracking, no external scripts and no network calls.</p>
+    <h3>What counts as a record</h3>
+    <p>A record is one discrete, dated event — a firing, a pardon, a disclosure, a ruling, a deal, a lawsuit — involving potential corruption, conflicts of interest or abuse of power by Donald Trump, his administration or Republican officials, from Jan 20, 2025 onward. Each record has a short summary written in our own words, the people and organizations named in the sources, a dollar amount <em>only if a source states it</em>, any denial or response the source reports, and at least one link to original reporting or a public document.</p>
+    <h3 id="taxonomy">Status taxonomy</h3>
+    <div id="legend" class="legend"></div>
+    <p>Status is assigned conservatively: when evidence sits between two levels we use the lower one. A record's status describes the <em>core claim in its title</em> — e.g. a pardon is a documented fact even when the reason for it is only alleged, and the summary says which parts are which.</p>
+    <h3>Methodology</h3>
+    <ol>
+      <li><strong>Collect</strong> — candidates come from investigative and wire reporting (cited so far: AP, Reuters, The New York Times, The Washington Post, Bloomberg Government, NPR, PolitiFact, Government Executive, E&amp;E News and others; watchdog work such as CREW, Democracy Defenders Fund and Public Citizen), government sources (GAO decisions, OGE disclosures, DOJ clemency warrants, the Federal Register, court opinions, CRS reports) and congressional oversight letters.</li>
+      <li><strong>Verify</strong> — each item is checked against at least one source the editor actually opened or saw at that exact URL. Primary documents are preferred; partisan letters are labelled as congressional sources and used for what they document (that a letter was sent, what a record shows), not as proof of wrongdoing.</li>
+      <li><strong>Summarize</strong> — 2–5 sentences, neutral verbs (“reported”, “alleged”, “found”), no quoting of articles beyond a few words, and denials included where reported.</li>
+      <li><strong>Label</strong> — assign one status; record amounts and dates only to the precision the source gives (YYYY, YYYY-MM or YYYY-MM-DD).</li>
+      <li><strong>Validate &amp; publish</strong> — <code>node scripts/validate.mjs</code> checks required fields, status values, URL and date formats and duplicate ids; <code>node scripts/build-csv.mjs</code> regenerates the CSV and the site's data file.</li>
+    </ol>
+    <h3>Adding or correcting information</h3>
+    <p>See <code>CONTRIBUTING.md</code> in the repository: add a record to <code>data/records.json</code>, run the two scripts, and open a pull request with the sources. Corrections and responses from anyone named are welcome and will be added with a link.</p>
+    <h3>Limitations</h3>
+    <ul>
+      <li>This is a curated sample (<span id="aboutCount"></span> records), not a complete catalogue. Absence from the ledger means nothing.</li>
+      <li>Some links point to syndicated or archived copies of articles where the original was paywalled; the original outlet is credited.</li>
+      <li>Updates are made through the documented review process above, not by automatic scraping or AI summarization — every record is human-checked against its sources.</li>
+    </ul>
+    <h3>License</h3>
+    <p>Code: MIT. Dataset: CC BY 4.0 — please credit “Public Trust Ledger” <em>and</em> the original sources listed on each record. Linked articles and documents remain the property of their publishers; nothing here implies their endorsement.</p>
+    <p class="muted">Data last built: <span id="built"></span></p>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="drawer-card">
+    <button class="x" id="dClose" aria-label="Close">×</button>
+    <div id="dBody"></div>
+  </div>
+</div>
+
+<footer class="foot">
+  <span>Public Trust Ledger · open data CC BY 4.0 · code MIT · built for <a href="https://poidh.xyz/base/bounty/1577" target="_blank" rel="noopener">poidh bounty #1577</a></span>
+  <span>Summaries are original; all credit for reporting belongs to the linked outlets and agencies.</span>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
